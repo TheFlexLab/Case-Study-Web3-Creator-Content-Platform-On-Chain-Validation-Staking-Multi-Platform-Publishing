@@ -1,0 +1,76 @@
+{
+  "address": "0x29864c679d755217441fD17F53aF262fC564da34",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "components": [
+            {
+              "internalType": "address",
+              "name": "creator",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "clarity",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "impact",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "originality",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "positiveVotes",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "negativeVotes",
+              "type": "uint256"
+            }
+          ],
+          "internalType": "struct FinalizationHelper.FinalizationData",
+          "name": "data",
+          "type": "tuple"
+        },
+        {
+          "internalType": "address",
+          "name": "tokenAddress",
+          "type": "address"
+        },
+        {
+          "internalType": "address",
+          "name": "platformRewards",
+          "type": "address"
+        },
+        {
+          "internalType": "address",
+          "name": "liquidityPoolAddress",
+          "type": "address"
+        }
+      ],
+      "name": "handleFinalization",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "approved",
+          "type": "bool"
+        },
+        {
+          "internalType": "uint256",
+          "name": "totalReward",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ]
+}

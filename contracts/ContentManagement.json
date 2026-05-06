@@ -1,0 +1,141 @@
+{
+  "address": "0x0a50b0e70c99996Dd26F690A1F5564750d4885A6",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "_contentValidation",
+          "type": "address"
+        },
+        {
+          "internalType": "address",
+          "name": "_engagementMetrics",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "inputs": [],
+      "name": "contentValidation",
+      "outputs": [
+        {
+          "internalType": "contract ContentValidation",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "engagementMetrics",
+      "outputs": [
+        {
+          "internalType": "contract EngagementMetrics",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "getAllFinalizedContents",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "address",
+              "name": "creator",
+              "type": "address"
+            },
+            {
+              "internalType": "string",
+              "name": "contentHash",
+              "type": "string"
+            },
+            {
+              "internalType": "enum ContentValidation.ContentType",
+              "name": "contentType",
+              "type": "uint8"
+            },
+            {
+              "internalType": "bool",
+              "name": "disputed",
+              "type": "bool"
+            },
+            {
+              "components": [
+                {
+                  "internalType": "uint256",
+                  "name": "views",
+                  "type": "uint256"
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "likes",
+                  "type": "uint256"
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "shares",
+                  "type": "uint256"
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "comments",
+                  "type": "uint256"
+                }
+              ],
+              "internalType": "struct EngagementMetrics.EngagementMetricsData",
+              "name": "metrics",
+              "type": "tuple"
+            },
+            {
+              "internalType": "address[]",
+              "name": "sharers",
+              "type": "address[]"
+            },
+            {
+              "components": [
+                {
+                  "internalType": "address",
+                  "name": "author",
+                  "type": "address"
+                },
+                {
+                  "internalType": "string",
+                  "name": "text",
+                  "type": "string"
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "timestamp",
+                  "type": "uint256"
+                }
+              ],
+              "internalType": "struct EngagementMetrics.Comment[]",
+              "name": "comments",
+              "type": "tuple[]"
+            },
+            {
+              "internalType": "bool",
+              "name": "hasLiked",
+              "type": "bool"
+            }
+          ],
+          "internalType": "struct ContentManagement.FullContentData[]",
+          "name": "",
+          "type": "tuple[]"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ]
+}
